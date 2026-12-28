@@ -543,9 +543,9 @@ notepad-plus-plus/notepad-plus-plus
 * [#6288 "Politics should not invade the technology world."](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/6288)
 * [#6509 "Remove China-related issues"](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/6509)
 * [#7405 "shame of you, shame of taiwan"](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/7405)
-* In 2020, Notepad++ included "Stand with Hong Kong" in its release name. This too resulted in backslash from Chinese users.
+* In 2020, Notepad++ included "Stand with Hong Kong" in its release name. This too resulted in backlash from Chinese users.
 * [#8659 "Please don't put personal political bias in an open source code base."](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/8659)
-* In 2022, Notepad++ included "Boycott Beijing 2022" in its release name. Once again, this resulted in backslash from Chinese users.
+* In 2022, Notepad++ included "Boycott Beijing 2022" in its release name. Once again, this resulted in backlash from Chinese users.
 * [#11153 "Notepad++ should stop using political slogans in its release names"](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/11153)
 
 [Legcord/Legcord/issues/745](https://github.com/Legcord/Legcord/issues/745)
